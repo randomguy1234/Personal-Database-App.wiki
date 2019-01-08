@@ -21,3 +21,9 @@ subject to changes but for now:
 * view the table
 * search for specific things stored in the table
 * change the name of the table
+
+
+***
+# Versions
+1. 0.5 Complete (purely Navigation)
+2. 0.6 Ongoing (Navigation + Database Creation + Database View)
